@@ -11,31 +11,49 @@
             background: #f5f5f5;
             color: #333;
         }
+
+        /* Banner */
+        .banner {
+            background: url('https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1200&q=60') no-repeat center center/cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 5px black;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
         header {
             background: #6a1b9a;
             color: white;
             padding: 25px;
             text-align: center;
         }
+
         .container {
             width: 90%;
             max-width: 900px;
             margin: auto;
             padding: 20px;
         }
+
         h2 {
             color: #6a1b9a;
             border-left: 5px solid #6a1b9a;
             padding-left: 10px;
             margin-bottom: 15px;
         }
-        .course-box, .form-box {
+
+        .section-box {
             background: white;
             padding: 20px;
             border-radius: 10px;
             box-shadow: 0 2px 6px rgba(0,0,0,0.1);
             margin-bottom: 30px;
         }
+
         .course-item {
             background: #ececec;
             padding: 12px;
@@ -43,11 +61,26 @@
             border-radius: 6px;
             font-size: 18px;
         }
+
         .desc {
             font-size: 15px;
             margin-top: 5px;
             color: #555;
         }
+
+        .fees {
+            font-size: 15px;
+            margin-top: 5px;
+            color: #000;
+            font-weight: bold;
+        }
+
+        .course-img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
         .whatsapp-btn {
             display: block;
             width: 100%;
@@ -60,6 +93,7 @@
             text-decoration: none;
             margin-bottom: 30px;
         }
+
         input, select, textarea {
             width: 100%;
             padding: 12px;
@@ -67,6 +101,7 @@
             border-radius: 6px;
             border: 1px solid #ccc;
         }
+
         button {
             background: #6a1b9a;
             color: white;
@@ -77,6 +112,7 @@
             cursor: pointer;
             margin-top: 10px;
         }
+
         footer {
             background: #6a1b9a;
             color: white;
@@ -87,6 +123,11 @@
     </style>
 </head>
 <body>
+
+<!-- Banner -->
+<div class="banner">
+    Welcome to Habeebunnisa Academy
+</div>
 
 <header>
     <h1>Habeebunnisa Academy</h1>
@@ -100,40 +141,81 @@
         Chat on WhatsApp
     </a>
 
+    <!-- About Us -->
+    <h2>About Us</h2>
+    <div class="section-box">
+        <p>
+            Habeebunnisa Academy is dedicated to empowering students with practical skills, confidence, and professional training.
+            Our courses are designed to help learners succeed in interviews, teaching careers, corporate roles, and digital fields.
+        </p>
+    </div>
+
+    <!-- Why Choose Us -->
+    <h2>Why Choose Our Academy</h2>
+    <div class="section-box">
+        <ul>
+            <li>Experienced Trainers</li>
+            <li>Affordable Fees</li>
+            <li>Practical Training & Real Examples</li>
+            <li>Interview & Resume Support</li>
+            <li>Flexible Timings</li>
+            <li>Weekend Workshops Available</li>
+        </ul>
+    </div>
+
     <!-- Courses Section -->
     <h2>Our Courses & Services</h2>
 
-    <div class="course-box">
+    <div class="section-box">
+
         <div class="course-item">
             📘 Spoken English
-            <div class="desc">Improve fluency, grammar, vocabulary, and confidence in speaking.</div>
+            <img class="course-img" src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=800&q=60">
+            <div class="desc">Improve fluency, grammar, vocabulary, and confidence.</div>
+            <div class="fees">Fee: ₹1000 — Duration: 1 Month</div>
         </div>
 
         <div class="course-item">
-            👩‍🏫 Teacher Interview & Demo Course
-            <div class="desc">Training for demo classes, interview questions, and classroom handling.</div>
+            👩‍🏫 Teacher Demo Mastery
+            <img class="course-img" src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=60">
+            <div class="desc">Master demo classes, interview questions, and classroom handling.</div>
+            <div class="fees">Fee: ₹800 — Duration: 7 Days</div>
         </div>
 
         <div class="course-item">
-            📝 Interview Preparation & Resume Mastery Workshop (Weekend)
-            <div class="desc">Weekend workshop covering resume building, interview skills, and mock interviews.</div>
+            📝 Interview Preparation & Resume Mastery (Weekend)
+            <img class="course-img" src="https://images.unsplash.com/photo-1554774853-b414d3b3c9e0?auto=format&fit=crop&w=800&q=60">
+            <div class="desc">Weekend workshop covering resume building & interview skills.</div>
+            <div class="fees">Fee: ₹499 — Duration: 2 Days (Weekend)</div>
         </div>
 
         <div class="course-item">
             💼 HR Course
-            <div class="desc">Learn recruitment, onboarding, payroll basics, HR documentation, and communication.</div>
+            <img class="course-img" src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=60">
+            <div class="desc">Learn recruitment, onboarding, payroll basics, HR documentation.</div>
+            <div class="fees">Fee: ₹1500 — Duration: 12 Days</div>
         </div>
 
         <div class="course-item">
-            📣 Digital Marketing Course
-            <div class="desc">Covers social media marketing, ads, SEO, content creation, and branding.</div>
+            📣 Digital Marketing — Part 1
+            <img class="course-img" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=60">
+            <div class="desc">Social media marketing, ads, branding basics.</div>
+            <div class="fees">Fee: ₹1000 — Duration: 4 Weeks</div>
         </div>
+
+        <div class="course-item">
+            📣 Digital Marketing — Part 2
+            <img class="course-img" src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=800&q=60">
+            <div class="desc">Advanced SEO, content strategy, analytics.</div>
+            <div class="fees">Fee: ₹1500 — Duration: 6 Weeks</div>
+        </div>
+
     </div>
 
     <!-- Registration Form -->
     <h2>Course Registration Form</h2>
 
-    <div class="form-box">
+    <div class="section-box">
         <form>
             <label>Your Name</label>
             <input type="text" placeholder="Enter your full name" required>
@@ -145,10 +227,11 @@
             <select required>
                 <option value="">Choose a course</option>
                 <option>Spoken English</option>
-                <option>Teacher Interview & Demo Course</option>
-                <option>Interview Preparation & Resume Mastery Workshop</option>
+                <option>Teacher Demo Mastery</option>
+                <option>Interview Preparation & Resume Mastery</option>
                 <option>HR Course</option>
-                <option>Digital Marketing Course</option>
+                <option>Digital Marketing Part 1</option>
+                <option>Digital Marketing Part 2</option>
             </select>
 
             <label>Message (Optional)</label>
