@@ -29,11 +29,12 @@
             padding-left: 10px;
             margin-bottom: 15px;
         }
-        .course-box {
+        .course-box, .form-box {
             background: white;
             padding: 20px;
             border-radius: 10px;
             box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
         }
         .course-item {
             background: #ececec;
@@ -41,6 +42,40 @@
             margin-bottom: 10px;
             border-radius: 6px;
             font-size: 18px;
+        }
+        .desc {
+            font-size: 15px;
+            margin-top: 5px;
+            color: #555;
+        }
+        .whatsapp-btn {
+            display: block;
+            width: 100%;
+            background: #25D366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 20px;
+            text-decoration: none;
+            margin-bottom: 30px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        button {
+            background: #6a1b9a;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            cursor: pointer;
+            margin-top: 10px;
         }
         footer {
             background: #6a1b9a;
@@ -59,15 +94,70 @@
 </header>
 
 <div class="container">
+
+    <!-- WhatsApp Button -->
+    <a class="whatsapp-btn" href="https://wa.me/919999999999" target="_blank">
+        Chat on WhatsApp
+    </a>
+
+    <!-- Courses Section -->
     <h2>Our Courses & Services</h2>
 
     <div class="course-box">
-        <div class="course-item">📘 Spoken English</div>
-        <div class="course-item">👩‍🏫 Teacher Interview & Demo Course</div>
-        <div class="course-item">📝 Interview Preparation & Resume Mastery Workshop (Weekend)</div>
-        <div class="course-item">💼 HR Course</div>
-        <div class="course-item">📣 Digital Marketing Course</div>
+        <div class="course-item">
+            📘 Spoken English
+            <div class="desc">Improve fluency, grammar, vocabulary, and confidence in speaking.</div>
+        </div>
+
+        <div class="course-item">
+            👩‍🏫 Teacher Interview & Demo Course
+            <div class="desc">Training for demo classes, interview questions, and classroom handling.</div>
+        </div>
+
+        <div class="course-item">
+            📝 Interview Preparation & Resume Mastery Workshop (Weekend)
+            <div class="desc">Weekend workshop covering resume building, interview skills, and mock interviews.</div>
+        </div>
+
+        <div class="course-item">
+            💼 HR Course
+            <div class="desc">Learn recruitment, onboarding, payroll basics, HR documentation, and communication.</div>
+        </div>
+
+        <div class="course-item">
+            📣 Digital Marketing Course
+            <div class="desc">Covers social media marketing, ads, SEO, content creation, and branding.</div>
+        </div>
     </div>
+
+    <!-- Registration Form -->
+    <h2>Course Registration Form</h2>
+
+    <div class="form-box">
+        <form>
+            <label>Your Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Phone Number</label>
+            <input type="text" placeholder="Enter your phone number" required>
+
+            <label>Select Course</label>
+            <select required>
+                <option value="">Choose a course</option>
+                <option>Spoken English</option>
+                <option>Teacher Interview & Demo Course</option>
+                <option>Interview Preparation & Resume Mastery Workshop</option>
+                <option>HR Course</option>
+                <option>Digital Marketing Course</option>
+            </select>
+
+            <label>Message (Optional)</label>
+            <textarea placeholder="Write your message"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
 </div>
 
 <footer>
